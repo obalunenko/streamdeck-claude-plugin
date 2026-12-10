@@ -14,7 +14,7 @@
     "package": "npm run build && rm -f dist/*.streamDeckPlugin && mkdir -p dist && zip -r -q dist/streamdeck-claude-plugin.streamDeckPlugin com.obalunenko.claudeperm.sdPlugin -x '*/logs/*' -x '*.DS_Store'"
   },
   "dependencies": {
-    "ws": "8.21.3"
+    "ws": "8.23.0"
   },
   "devDependencies": {
     "esbuild": "0.28.2"
